@@ -16,7 +16,7 @@ Ingénieur polytechnicien (X2018, Télécom Paris). Je conçois les systèmes d'
 
 | Projet | Description | Stack |
 |---|---|---|
-| [**PianoTrace**](https://github.com/julienbergerot/pianotrace) | Transforme un tutoriel piano YouTube en partition interactive, par vision par ordinateur | FastAPI · OpenCV · Next.js |
+| [**PianoTrace**](https://github.com/julienbergerot/pianotrace) | Transforme un tutoriel piano YouTube en partition interactive, par vision par ordinateur · [**voir le site**](https://pianotrace.vercel.app) | FastAPI · OpenCV · Next.js |
 | [**Idle Hero TD optimizer**](https://github.com/julienbergerot/idle-hero-td-optimizer) | Recherche exhaustive et vectorisée de la meilleure équipe dans un jeu mobile | Python · NumPy |
 | [**Disparition**](https://github.com/julienbergerot/escape-game) | Escape game temps réel entre amis : écran projeté, un téléphone par joueur | Next.js · Supabase Realtime |
 | [**Rembobine**](https://github.com/julienbergerot/rembobine) | Vidéoclub personnel pour regarder des vidéos hors ligne | FastAPI · Next.js |
